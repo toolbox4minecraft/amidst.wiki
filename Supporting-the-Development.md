@@ -9,6 +9,8 @@ To report a bug, create [a new issue](https://github.com/toolbox4minecraft/amids
 * the used Minecraft version
 * the used Amidst version
 * the error message, if any
+* What did you do to produce the error?
+* (How) can the error be reproduced?
 
 ### Requesting a Feature
 
