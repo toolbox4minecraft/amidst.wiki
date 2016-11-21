@@ -5,6 +5,7 @@
 
 ## Feature Documentation
 
+* [[Using Amidst]]
 * [[Using a Save Game]]
 * [[Biome Highlighter]]
 * [[Debug Widget]]
