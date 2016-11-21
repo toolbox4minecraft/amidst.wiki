@@ -2,13 +2,6 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**
 
-- [Which Minecraft versions are supported?](#which-minecraft-versions-are-supported)
-  - [Can I use Amidst with the Windows 10, Xbox, Playstation or Pocket Edition of Minecraft?](#can-i-use-amidst-with-the-windows-10-xbox-playstation-or-pocket-edition-of-minecraft)
-  - [Can I use Amidst with a modded Minecraft version?](#can-i-use-amidst-with-a-modded-minecraft-version)
-- [How can I run Amidst?](#how-can-i-run-amidst)
-  - [Do I need to install Minecraft?](#do-i-need-to-install-minecraft)
-  - [What are the System Requirements?](#what-are-the-system-requirements)
-  - [So, how exactly can I run Amidst?](#so-how-exactly-can-i-run-amidst)
 - [What is all the information in the window title?](#what-is-all-the-information-in-the-window-title)
   - [What is the difference between the Minecraft version and launcher profile?](#what-is-the-difference-between-the-minecraft-version-and-launcher-profile)
   - [What is the difference between the selected and the recognised Minecraft version?](#what-is-the-difference-between-the-selected-and-the-recognised-minecraft-version)
@@ -23,46 +16,6 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 
-
-## Which Minecraft versions are supported?
-
-We support Minecraft versions from beta 1.8 up to the latest snapshot. If you find an issue with a specific Minecraft version, [please report it](https://github.com/toolbox4minecraft/amidst/wiki/Supporting-the-Development#reporting-a-bug).
-
-### Can I use Amidst with the Windows 10, Xbox, Playstation or Pocket Edition of Minecraft?
-
-No. Amidst only supports the PC/Mac edition of Minecraft.
-
-### Can I use Amidst with a modded Minecraft version?
-
-In general, Amidst is not designed to support modded Minecraft versions. Especially, it cannot display biomes that are introduced by mods. However, if it is a mod that does not modify the biome generator, Amidst might just work fine with it. As always: Do this at your own risk. We consider all bug reports about modded Minecraft versions as invalid.
-
-Please note, that Optifine is considered a mod. Even though it does not alter the biome generator, it prevents Amidst to use the modded Minecraft profile. Please select an unmodded Minecraft profile.
- 
-## How can I run Amidst?
-
-To run Amidst, you directly execute the Amidst jar file. You do **not** need to insert it into the Minecraft jar file, like it is the case for many other mods. Please note that there is also an exe file for Windows users as well as a zip file for OS X users. However, these should behave exactly the same way as the jar file. If you need more control, you can use the [Command Line Interface](https://github.com/toolbox4minecraft/amidst/wiki/Command-Line-Interface).
-
-### Do I need to install Minecraft?
-
-Yes. Even though Amidst is **not** integrated into the Minecraft jar file like other mods, it uses the local Minecraft installation. Thus, you need to create an **unmodded** profile in the Minecraft launcher which executes the Minecraft version you want to use with Amidst. Also, you need to run this Minecraft profile at least once to make sure all required files are downloaded by the Minecraft launcher.
-
-### What are the System Requirements?
-
-* Operating System: Any
-* Java Version: at least Java 8
-
-### So, how exactly can I run Amidst?
-
-Follow these steps:
-
-1. Install Java - at least Java 8
-2. Install Minecraft
-3. Create an unmodded profile in the Minecraft launcher with the Minecraft version you want to use with Amidst.
-4. Start the profile, so you see at least the Minecraft title screen.
-5. Download Amidst
-6. Execute Amidst
-7. Select the profile you just created
-8. You can now render maps
 
 ## What is all the information in the window title?
 
