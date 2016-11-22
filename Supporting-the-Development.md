@@ -11,6 +11,8 @@ To report a bug, create [a new issue](https://github.com/toolbox4minecraft/amids
 * the error message, if any
 * What did you do to produce the error?
 * (How) can the error be reproduced?
+* What did you expect to happen?
+* What did actually happen?
 
 ### Requesting a Feature
 
