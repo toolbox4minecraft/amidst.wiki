@@ -11,7 +11,6 @@
   - [Why are the structures displayed by Amidst incorrect?](#why-are-the-structures-displayed-by-amidst-incorrect)
   - [Why does Amidst not display Dungeons?](#why-does-amidst-not-display-dungeons)
 - [What is the history of Amidst?](#what-is-the-history-of-amidst)
-- [How can I get in contact?](#how-can-i-get-in-contact)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -80,9 +79,3 @@ There is also a statement by skiphs about [the history of Amidst](https://github
 After the development in the main repository slowed down, DrFrankenstone aka Treer started to maintain a fork, called [AmidstExporter](https://github.com/Treer/AmidstExporter). He added support for many new features.
 
 After a while, Amidst underwent a huge refactoring. The merging of the iteration three code with the iteration four code was finished, new features were added and many features of AmidstExporter were ported back to Amidst. During this process, Amidst was moved to this repository to enable easier collaboration of multiple developers.
-
-## How can I get in contact?
-
-Most of the time, one of the sections in [Supporting the Development](https://github.com/toolbox4minecraft/amidst/wiki/Supporting-the-Development) will match your intent. If it does, please follow the instructions provided there. However, there are a few reasons to directly and privately contact the developers, for example to submit crash reports containing information that should not be published. If this matches your intent, here is the mail address of the project:
-
-toolbox4minecraft+amidst@gmail.com
