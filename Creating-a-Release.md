@@ -24,9 +24,13 @@ To release Amidst, follow these steps:
 5. Update the update document (only if not a pre-release)
   * the update document is used by Amidst to check for updates
   * if you have write access, you can edit the update document here
-    * https://github.com/toolbox4minecraft/amidst/edit/gh-pages/api/update-information.json
+    * https://github.com/toolbox4minecraft/amidst/blob/gh-pages/api/update-information.json
   * to generate the update document, you can use the devtool `GenerateUpdateInformationJson`
     * it uses the information from the file `src/main/resources/amidst/metadata.properties`
     * you can add an optional message which is displayed to the user, use this with care
 
 6. Update the Amidst entry in the [Minecraft wiki](http://minecraft.gamepedia.com/Programs_and_editors/Mapping) (only if not a pre-release)
+
+7. Update third party package managers (only if not a pre-release)
+  * for homebrew cask (see [#128](https://github.com/toolbox4minecraft/amidst/issues/128)) there seems to be a third party that updates the package information
+    * https://github.com/caskroom/homebrew-cask/blob/master/Casks/amidst.rb
