@@ -1,15 +1,10 @@
-## Knowledge
-
-* [[FAQ]]
-* [[Biome Color Table]]
-
 ## Feature Documentation
 
 * [[Using Amidst]]
 * [[Using a Save Game]]
+* [[The End map]]
 * [[Biome Highlighter]]
 * [[Debug Widget]]
-* [[The End map]]
 
 ## Secret Features
 
@@ -19,8 +14,17 @@ Not all of Amidst's features can be discovered through the GUI. Here are some ex
 * [[Biome Profiles]]
 * [[Command Line Interface]]
 
-## Information for Contributors
+## Knowledge
+
+* [[Behind the Scenes]]
+* [[Window Title]]
+* [[Biome Color Table]]
+* [[History of Amidst]]
+
+## Contributor Information
+
 * [[Supporting the Development]]
+* [[Setting up the Environment]]
 * [[Building from Source Code]]
 * [[Creating a Release]]
 * [Roadmap](https://github.com/toolbox4minecraft/amidst/milestones)
