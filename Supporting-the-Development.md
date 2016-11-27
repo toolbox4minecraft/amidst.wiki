@@ -47,3 +47,9 @@ Before you make a contribution, please make sure you are allowed to do so. This 
 Basically this means: Do not contribute content that you took from somebody else. This does especially mean, that you cannot make contributions that contain asserts owned by Mojang.
 
 By making the contribution you explain that you are authorized to do so. Also, you accept that your contribution will be licensed under the GPLv3.
+
+### How can I get in contact?
+
+Most of the time, one of the sections above will match your intent. If it does, please follow the instructions provided there. However, there are a few reasons to directly and privately contact the developers, for example to submit crash reports containing information that should not be published. If this matches your intent, here is the mail address of the project:
+
+toolbox4minecraft+amidst@gmail.com
