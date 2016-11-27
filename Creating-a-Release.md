@@ -32,5 +32,6 @@ To release Amidst, follow these steps:
 6. Update the Amidst entry in the [Minecraft wiki](http://minecraft.gamepedia.com/Programs_and_editors/Mapping) (only if not a pre-release)
 
 7. Update third party package managers (only if not a pre-release)
-  * for homebrew cask (see [#128](https://github.com/toolbox4minecraft/amidst/issues/128)) there seems to be a third party that updates the package information
+  * for homebrew cask there seems to be a third party that updates the package information
+    * [#128](https://github.com/toolbox4minecraft/amidst/issues/128)
     * https://github.com/caskroom/homebrew-cask/blob/master/Casks/amidst.rb
