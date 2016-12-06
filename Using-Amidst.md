@@ -19,7 +19,7 @@ You **cannot** use Amidst with:
 
 * any Minecraft version before Minecraft beta 1.8
 * any modded Minecraft version
-* the Windows 10, Xbox, Playstation or Pocket Edition of Minecraft
+* the Console Edition (Xbox, Playstation, WiiU) and Pocket/Windows 10 Edition of Minecraft
 
 ## How can I use Amidst with different Minecraft versions?
 
