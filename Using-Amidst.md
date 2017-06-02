@@ -27,9 +27,7 @@ Over the different versions of Minecraft, the game changed its biome generator m
 
 ## Why can I not use Amidst with a modded Minecraft version?
 
-In general, Amidst is not designed to support modded Minecraft versions. Especially, it cannot display biomes that are introduced by mods. However, if it is a mod that does not modify the biome generator, Amidst might just work fine with it. As always: Do this at your own risk. We consider all bug reports about modded Minecraft versions as invalid.
-
-Please note, that Optifine is considered a mod. Even though it does not alter the biome generator, it prevents Amidst to use the modded Minecraft profile. Please select an unmodded Minecraft profile.
+In general, Amidst is not designed to support modded Minecraft versions. However, when a modded Minecraft profile is selected, Amidst will try to load the underlying vanilla Minecraft version instead. This is especially useful for mods like Optifine, which does not alter the biome generation. However, if the modded Minecraft profile uses a different biome generator than the corresponding vanilla Minecraft version, Amidst will still show you the vanilla map, which is different from the actually generated world.
 
 ## Why are there multiple different files?
 
