@@ -21,7 +21,7 @@ So the End map shows a miniature island pattern to indicate the areas where they
 
 (Note that the island locations are fixed the first time they are generated - the two images above were taken by creating two separate worlds that shared the same seed. Positions of Chorus trees are similarly not determined by the seed)
 
-##Why does the map show the islands as circles?
+## Why does the map show the islands as circles?
 
 The End map gives a good idea of the location and shape of the large land masses, but not their coastlines.
 
