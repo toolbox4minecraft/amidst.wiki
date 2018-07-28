@@ -3,6 +3,7 @@ To release Amidst, follow these steps:
 1. Update the metadata on `master`
   * checkout the branch `master`
   * update information in `src/main/resources/amidst/metadata.properties`
+  * update wrapper information in `/travis-ci/{wrapper-for-mac, wrapper-for-windows}/pom.xml`
   * commit and push
 
 2. Update the branch `releases`
