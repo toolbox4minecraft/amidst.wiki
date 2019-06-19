@@ -4,10 +4,7 @@ Amidst uses maven for its build process.
 
 ### Building the jar file
 
-* `mvn clean`
 * `mvn install`
-
-The command `mvn clean` will actually install a dependency that is not available from a public maven repository to the local maven repository, so it is necessary to execute.
 
 This will place the jar file under `target/<filename>.jar`.
 
