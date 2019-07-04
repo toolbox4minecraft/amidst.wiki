@@ -52,4 +52,4 @@ By making the contribution you explain that you are authorized to do so. Also, y
 
 Most of the time, one of the sections above will match your intent. If it does, please follow the instructions provided there. However, there are a few reasons to directly and privately contact the developers, for example to submit crash reports containing information that should not be published. If this matches your intent, here is the mail address of the project:
 
-toolbox4minecraft+amidst@gmail.com
+toolbox4minecraft+amidst@outlook.com
