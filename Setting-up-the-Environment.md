@@ -1,4 +1,4 @@
-1. **Download and Install the latest [version of the Eclipse IDE for Java Developers](https://www.eclipse.org/downloads/packages/release/2019-12/r/eclipse-ide-java-developers)**
+1. **Download and Install the [latest version of the Eclipse IDE for Java Developers](https://www.eclipse.org/downloads/packages/release/2019-12/r/eclipse-ide-java-developers)**
 2. **Download and Install a Git Client**
 
     We recommend a nice GUI like SmartGit or SourceTree.
