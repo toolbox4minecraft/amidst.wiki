@@ -49,3 +49,5 @@ Yes. If you need more control over how to start Amidst, you can use the [Command
 
 * Operating System: Linux, Windows or Mac OS X
 * Java Version: Java 8 or higher
+
+On Linux, when using a non-parenting window manager such as dwm or swaywm, it may be necessary to inform the java toolkit about that, by:`export _JAVA_AWT_WM_NONREPARENTING=1`
