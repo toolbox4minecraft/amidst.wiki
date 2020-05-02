@@ -1,84 +1,83 @@
 These are the default biome colors used by Amidst.
 
-Biome name | Biome id | Biome color
----------|-----------:|:----------:
-Ocean | 0 | ![Ocean](biome-color-images/0.png)
-Plains | 1 | ![Plains](biome-color-images/1.png)
-Desert | 2 | ![Desert](biome-color-images/2.png)
-Extreme Hills | 3 | ![Extreme Hills](biome-color-images/3.png)
-Forest | 4 | ![Forest](biome-color-images/4.png)
-Taiga | 5 | ![Taiga](biome-color-images/5.png)
-Swampland | 6 | ![Swampland](biome-color-images/6.png)
-River | 7 | ![River](biome-color-images/7.png)
-Hell | 8 | ![Hell](biome-color-images/8.png)
-The End | 9 | ![The End](biome-color-images/9.png)
-Frozen Ocean | 10 | ![Frozen Ocean](biome-color-images/10.png)
-Frozen River | 11 | ![Frozen River](biome-color-images/11.png)
-Ice Plains | 12 | ![Ice Plains](biome-color-images/12.png)
-Ice Mountains | 13 | ![Ice Mountains](biome-color-images/13.png)
-Mushroom Island | 14 | ![Mushroom Island](biome-color-images/14.png)
-Mushroom Island Shore | 15 | ![Mushroom Island Shore](biome-color-images/15.png)
-Beach | 16 | ![Beach](biome-color-images/16.png)
-Desert Hills | 17 | ![Desert Hills](biome-color-images/17.png)
-Forest Hills | 18 | ![Forest Hills](biome-color-images/18.png)
-Taiga Hills | 19 | ![Taiga Hills](biome-color-images/19.png)
-Extreme Hills Edge | 20 | ![Extreme Hills Edge](biome-color-images/20.png)
-Jungle | 21 | ![Jungle](biome-color-images/21.png)
-Jungle Hills | 22 | ![Jungle Hills](biome-color-images/22.png)
-Jungle Edge | 23 | ![Jungle Edge](biome-color-images/23.png)
-Deep Ocean | 24 | ![Deep Ocean](biome-color-images/24.png)
-Stone Beach | 25 | ![Stone Beach](biome-color-images/25.png)
-Cold Beach | 26 | ![Cold Beach](biome-color-images/26.png)
-Birch Forest | 27 | ![Birch Forest](biome-color-images/27.png)
-Birch Forest Hills | 28 | ![Birch Forest Hills](biome-color-images/28.png)
-Roofed Forest | 29 | ![Roofed Forest](biome-color-images/29.png)
-Cold Taiga | 30 | ![Cold Taiga](biome-color-images/30.png)
-Cold Taiga Hills | 31 | ![Cold Taiga Hills](biome-color-images/31.png)
-Mega Taiga | 32 | ![Mega Taiga](biome-color-images/32.png)
-Mega Taiga Hills | 33 | ![Mega Taiga Hills](biome-color-images/33.png)
-Extreme Hills+ | 34 | ![Extreme Hills+](biome-color-images/34.png)
-Savanna | 35 | ![Savanna](biome-color-images/35.png)
-Savanna Plateau | 36 | ![Savanna Plateau](biome-color-images/36.png)
-Mesa | 37 | ![Mesa](biome-color-images/37.png)
-Mesa Plateau F | 38 | ![Mesa Plateau F](biome-color-images/38.png)
-Mesa Plateau | 39 | ![Mesa Plateau](biome-color-images/39.png)
-Ocean M | 128 | ![Ocean M](biome-color-images/128.png)
-Sunflower Plains | 129 | ![Sunflower Plains](biome-color-images/129.png)
-Desert M | 130 | ![Desert M](biome-color-images/130.png)
-Extreme Hills M | 131 | ![Extreme Hills M](biome-color-images/131.png)
-Flower Forest | 132 | ![Flower Forest](biome-color-images/132.png)
-Taiga M | 133 | ![Taiga M](biome-color-images/133.png)
-Swampland M | 134 | ![Swampland M](biome-color-images/134.png)
-River M | 135 | ![River M](biome-color-images/135.png)
-Hell M | 136 | ![Hell M](biome-color-images/136.png)
-Sky M | 137 | ![Sky M](biome-color-images/137.png)
-Frozen Ocean M | 138 | ![Frozen Ocean M](biome-color-images/138.png)
-Frozen River M | 139 | ![Frozen River M](biome-color-images/139.png)
-Ice Plains Spikes | 140 | ![Ice Plains Spikes](biome-color-images/140.png)
-Ice Mountains M | 141 | ![Ice Mountains M](biome-color-images/141.png)
-Mushroom Island M | 142 | ![Mushroom Island M](biome-color-images/142.png)
-Mushroom Island Shore M | 143 | ![Mushroom Island Shore M](biome-color-images/143.png)
-Beach M | 144 | ![Beach M](biome-color-images/144.png)
-Desert Hills M | 145 | ![Desert Hills M](biome-color-images/145.png)
-Forest Hills M | 146 | ![Forest Hills M](biome-color-images/146.png)
-Taiga Hills M | 147 | ![Taiga Hills M](biome-color-images/147.png)
-Extreme Hills Edge M | 148 | ![Extreme Hills Edge M](biome-color-images/148.png)
-Jungle M | 149 | ![Jungle M](biome-color-images/149.png)
-Jungle Hills M | 150 | ![Jungle Hills M](biome-color-images/150.png)
-Jungle Edge M | 151 | ![Jungle Edge M](biome-color-images/151.png)
-Deep Ocean M | 152 | ![Deep Ocean M](biome-color-images/152.png)
-Stone Beach M | 153 | ![Stone Beach M](biome-color-images/153.png)
-Cold Beach M | 154 | ![Cold Beach M](biome-color-images/154.png)
-Birch Forest M | 155 | ![Birch Forest M](biome-color-images/155.png)
-Birch Forest Hills M | 156 | ![Birch Forest Hills M](biome-color-images/156.png)
-Roofed Forest M | 157 | ![Roofed Forest M](biome-color-images/157.png)
-Cold Taiga M | 158 | ![Cold Taiga M](biome-color-images/158.png)
-Cold Taiga Hills M | 159 | ![Cold Taiga Hills M](biome-color-images/159.png)
-Mega Spruce Taiga | 160 | ![Mega Spruce Taiga](biome-color-images/160.png)
-Mega Spruce Taiga (Hills) | 161 | ![Mega Spruce Taiga (Hills)](biome-color-images/161.png)
-Extreme Hills+ M | 162 | ![Extreme Hills+ M](biome-color-images/162.png)
-Savanna M | 163 | ![Savanna M](biome-color-images/163.png)
-Savanna Plateau M | 164 | ![Savanna Plateau M](biome-color-images/164.png)
-Mesa (Bryce) | 165 | ![Mesa (Bryce)](biome-color-images/165.png)
-Mesa Plateau F M | 166 | ![Mesa Plateau F M](biome-color-images/166.png)
-Mesa Plateau M | 167 | ![Mesa Plateau M](biome-color-images/167.png)
+| Biome name                       | Biome id |                         Biome color                          |
+| -------------------------------- | -------: | :----------------------------------------------------------: |
+| Ocean                            |        0 |              ![Ocean](biome-color-images/0.png)              |
+| Plains                           |        1 |             ![Plains](biome-color-images/1.png)              |
+| Desert                           |        2 |             ![Desert](biome-color-images/2.png)              |
+| Mountains                        |        3 |            ![Mountains](biome-color-images/3.png)            |
+| Forest                           |        4 |             ![Forest](biome-color-images/4.png)              |
+| Taiga                            |        5 |              ![Taiga](biome-color-images/5.png)              |
+| Swamp                            |        6 |              ![Swamp](biome-color-images/6.png)              |
+| River                            |        7 |              ![River](biome-color-images/7.png)              |
+| Nether Wastes                    |        8 |          ![Nether Wastes](biome-color-images/8.png)          |
+| The End                          |        9 |             ![The End](biome-color-images/9.png)             |
+| Frozen Ocean                     |       10 |          ![Frozen Ocean](biome-color-images/10.png)          |
+| Frozen River                     |       11 |          ![Frozen River](biome-color-images/11.png)          |
+| Snowy Tundra                     |       12 |          ![Snowy Tundra](biome-color-images/12.png)          |
+| Snowy Mountains                  |       13 |        ![Snowy Mountains](biome-color-images/13.png)         |
+| Mushroom Fields                  |       14 |        ![Mushroom Fields](biome-color-images/14.png)         |
+| Mushroom Field Shore             |       15 |      ![Mushroom Field Shore](biome-color-images/15.png)      |
+| Beach                            |       16 |             ![Beach](biome-color-images/16.png)              |
+| Desert Hills                     |       17 |          ![Desert Hills](biome-color-images/17.png)          |
+| Wooded Hills                     |       18 |          ![Wooded Hills](biome-color-images/18.png)          |
+| Taiga Hills                      |       19 |          ![Taiga Hills](biome-color-images/19.png)           |
+| Mountain Edge                    |       20 |         ![Mountain Edge](biome-color-images/20.png)          |
+| Jungle                           |       21 |             ![Jungle](biome-color-images/21.png)             |
+| Jungle Hills                     |       22 |          ![Jungle Hills](biome-color-images/22.png)          |
+| Jungle Edge                      |       23 |          ![Jungle Edge](biome-color-images/23.png)           |
+| Deep Ocean                       |       24 |           ![Deep Ocean](biome-color-images/24.png)           |
+| Stone Shore                      |       25 |          ![Stone Shore](biome-color-images/25.png)           |
+| Snowy Beach                      |       26 |          ![Snowy Beach](biome-color-images/26.png)           |
+| Birch Forest                     |       27 |          ![Birch Forest](biome-color-images/27.png)          |
+| Birch Forest Hills               |       28 |       ![Birch Forest Hills](biome-color-images/28.png)       |
+| Dark Forest                      |       29 |          ![Dark Forest](biome-color-images/29.png)           |
+| Snowy Taiga                      |       30 |          ![Snowy Taiga](biome-color-images/30.png)           |
+| Snowy Taiga Hills                |       31 |       ![Snowy Taiga Hills](biome-color-images/31.png)        |
+| Giant Tree Taiga                 |       32 |        ![Giant Tree Taiga](biome-color-images/32.png)        |
+| Giant Tree Taiga Hills           |       33 |     ![Giant Tree Taiga Hills](biome-color-images/33.png)     |
+| Wooded Mountains                 |       34 |        ![Wooded Mountains](biome-color-images/34.png)        |
+| Savanna                          |       35 |            ![Savanna](biome-color-images/35.png)             |
+| Savanna Plateau                  |       36 |        ![Savanna Plateau](biome-color-images/36.png)         |
+| Badlands                         |       37 |            ![Badlands](biome-color-images/37.png)            |
+| Wooded Badlands Plateau          |       38 |    ![Wooded Badlands Plateau](biome-color-images/38.png)     |
+| Badlands Plateau                 |       39 |        ![Badlands Plateau](biome-color-images/39.png)        |
+| Small End Islands                |       40 |       ![Small End Islands](biome-color-images/40.png)        |
+| End Midlands                     |       41 |          ![End Midlands](biome-color-images/41.png)          |
+| End Highlands                    |       42 |         ![End Highlands](biome-color-images/42.png)          |
+| End Barrens                      |       43 |          ![End Barrens](biome-color-images/43.png)           |
+| Warm Ocean                       |       44 |           ![Warm Ocean](biome-color-images/44.png)           |
+| Lukewarm Ocean                   |       45 |         ![Lukewarm Ocean](biome-color-images/45.png)         |
+| Cold Ocean                       |       46 |           ![Cold Ocean](biome-color-images/46.png)           |
+| Deep Warm Ocean                  |       47 |        ![Deep Warm Ocean](biome-color-images/47.png)         |
+| Deep Lukewarm Ocean              |       48 |      ![Deep Lukewarm Ocean](biome-color-images/48.png)       |
+| Deep Cold Ocean                  |       49 |        ![Deep Cold Ocean](biome-color-images/49.png)         |
+| Deep Frozen Ocean                |       50 |       ![Deep Frozen Ocean](biome-color-images/50.png)        |
+| The Void                         |      127 |           ![The Void](biome-color-images/127.png)            |
+| Sunflower Plains                 |      129 |       ![Sunflower Plains](biome-color-images/129.png)        |
+| Desert Lakes                     |      130 |         ![Desert Lakes](biome-color-images/130.png)          |
+| Gravelly Mountains               |      131 |      ![Gravelly Mountains](biome-color-images/131.png)       |
+| Flower Forest                    |      132 |         ![Flower Forest](biome-color-images/132.png)         |
+| Taiga Mountains                  |      133 |        ![Taiga Mountains](biome-color-images/133.png)        |
+| Swamp Hills                      |      134 |          ![Swamp Hills](biome-color-images/134.png)          |
+| Ice Spikes                       |      140 |          ![Ice Spikes](biome-color-images/140.png)           |
+| Modified Jungle                  |      149 |        ![Modified Jungle](biome-color-images/149.png)        |
+| Modified Jungle Edge             |      151 |     ![Modified Jungle Edge](biome-color-images/151.png)      |
+| Tall Birch Forest                |      155 |       ![Tall Birch Forest](biome-color-images/155.png)       |
+| Tall Birch Hills                 |      156 |       ![Tall Birch Hills](biome-color-images/156.png)        |
+| Dark Forest Hills                |      157 |       ![Dark Forest Hills](biome-color-images/157.png)       |
+| Snowy Taiga Mountains            |      158 |     ![Snowy Taiga Mountains](biome-color-images/158.png)     |
+| Giant Spruce Taiga               |      160 |      ![Giant Spruce Taiga](biome-color-images/160.png)       |
+| Giant Spruce Taiga Hills         |      161 |   ![Giant Spruce Taiga Hills](biome-color-images/161.png)    |
+| Gravelly Mountains+              |      162 |      ![Gravelly Mountains+](biome-color-images/162.png)      |
+| Shattered Savanna                |      163 |       ![Shattered Savanna](biome-color-images/163.png)       |
+| Shattered Savanna Plateau        |      164 |   ![Shattered Savanna Plateau](biome-color-images/164.png)   |
+| Eroded Badlands                  |      165 |        ![Eroded Badlands](biome-color-images/165.png)        |
+| Modified Wooded Badlands Plateau |      166 | ![Modified Wooded Badlands Plateau](biome-color-images/166.png) |
+| Modified Badlands Plateau        |      167 |   ![Modified Badlands Plateau](biome-color-images/167.png)   |
+| Bamboo Jungle                    |      168 |         ![Bamboo Jungle](biome-color-images/168.png)         |
+| Bamboo Jungle Hills              |      169 |      ![Bamboo Jungle Hills](biome-color-images/169.png)      |
+| Soul Sand Valley                 |      170 |       ![Soul Sand Valley](biome-color-images/170.png)        |
+| Crimson Forest                   |      171 |        ![Crimson Forest](biome-color-images/171.png)         |
+| Warped Forest                    |      172 |         ![Warped Forest](biome-color-images/172.png)         |
+| Basalt Deltas                    |      173 |         ![Basalt Deltas](biome-color-images/173.png)         |
