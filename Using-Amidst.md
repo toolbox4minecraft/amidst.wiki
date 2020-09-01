@@ -18,7 +18,7 @@ You **can** use Amidst with:
 You **cannot** use Amidst with:
 
 * any Minecraft version before Minecraft beta 1.8
-* any modded Minecraft version
+* any modded Minecraft version  This includes a profile that has Optifine installed.
 * the Console Edition (Xbox, Playstation, WiiU) and Pocket/Windows 10 Edition of Minecraft
 
 ## How can I use Amidst with different Minecraft versions?
