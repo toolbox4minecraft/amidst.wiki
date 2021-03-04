@@ -4,7 +4,8 @@ You can load a save game by selecting the menu entry `File` > `Open save game ..
 
 Amidst reads:
 
-* the world spawn
+* the world's Seed
+* the world Spawn point
 * the singleplayer and multiplayer player locations, including the dimension
 
 Amidst also loads player names and skins the Mojang servers.
